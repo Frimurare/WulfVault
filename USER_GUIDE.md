@@ -1,4 +1,4 @@
-# WulfVault User Guide v7.5.3 Inner Overhaul 🌅
+# WulfVault User Guide v7.5.4 Inner Overhaul 🌅
 
 **Complete Guide for Administrators and Users**
 
@@ -433,7 +433,7 @@ environment:
 docker logs wulfvault
 
 # Output shows:
-# WulfVault File Sharing System v7.5.3 Inner Overhaul
+# WulfVault File Sharing System v7.5.4 Inner Overhaul
 # Server starting on :8080
 # Server URL: https://files.yourdomain.com
 ```
@@ -2171,7 +2171,7 @@ Server logs display HTTP status codes to indicate the outcome of requests. Under
 
 ---
 
-**WulfVault v7.5.3 Inner Overhaul**
+**WulfVault v7.5.4 Inner Overhaul**
 **Copyright © 2025 Ulf Holmström (Frimurare)**
 **Licensed under AGPL-3.0**
 

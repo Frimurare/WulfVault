@@ -1,6 +1,6 @@
 # WulfVault Configuration Reference
 
-Configuration for **WulfVault** v7.5.3 "Inner Overhaul".
+Configuration for **WulfVault** v7.5.4 "Inner Overhaul".
 
 WulfVault has two layers of configuration:
 

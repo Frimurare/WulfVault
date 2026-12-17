@@ -202,8 +202,8 @@ labels:
 
 ### Tags
 
-- `latest` — latest stable release (currently `7.5.3` "Inner Overhaul")
-- `X.Y.Z` (for example `7.5.3`) — pin to a specific release
+- `latest` — latest stable release (currently `7.5.4` "Inner Overhaul")
+- `X.Y.Z` (for example `7.5.4`) — pin to a specific release
 
 ### Architecture
 
@@ -232,4 +232,4 @@ Ulf Holmström (Frimurare)
 
 ---
 
-**Latest Version:** 7.5.3 Inner Overhaul
+**Latest Version:** 7.5.4 Inner Overhaul

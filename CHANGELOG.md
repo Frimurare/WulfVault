@@ -7,6 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [7.5.4] - Inner Overhaul - 2026-12-17
+
+> **Recommended security update.** Rebuilt with Go 1.27.5, which fixes six
+> vulnerabilities in the Go standard library that are reachable from
+> WulfVault (HTTP/2, HTTP request and form parsing, `mime/multipart` and
+> `encoding/json`). The application, its features and the database are the
+> same as in 7.5.3; no configuration changes are needed.
+
+### Security
+- Go toolchain 1.27.4 → 1.27.5 (binary and Docker builder image). Fixes
+  GO-2026-7037, GO-2026-7038, GO-2026-7039, GO-2026-7049, GO-2026-7051 and
+  GO-2026-7052. `govulncheck ./...` now reports no vulnerabilities.
+
+### Changed
+- Dependencies updated: `golang.org/x/crypto` 0.62.0, `golang.org/x/sys`
+  0.51.0, `modernc.org/sqlite` 1.64.0, `modernc.org/libc` 1.83.2,
+  `github.com/coreos/go-oidc/v3` 3.22.0, `github.com/boombuler/barcode` 1.2.0.
+
 ## [7.5.3] - Inner Overhaul - 2026-11-18
 
 > **Recommended update for Docker users.** The 7.5.3 Docker image has **no

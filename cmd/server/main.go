@@ -26,7 +26,7 @@ import (
 )
 
 const (
-	Version = "7.5.3 Inner Overhaul"
+	Version = "7.5.4 Inner Overhaul"
 )
 
 var (
